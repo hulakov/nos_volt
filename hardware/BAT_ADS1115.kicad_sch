@@ -2518,7 +2518,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a1644d2-aa27-4d80-8b2d-edcc59608e49")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0204"
 			(at 129.54 83.82 0)
 			(effects
 				(font
@@ -2568,7 +2568,7 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b91b158d-0995-46c2-acca-efa58b88f071"
-					(reference "#PWR0202")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -2690,7 +2690,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39447ef7-153b-4037-94ed-8593e22aad46")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0207"
 			(at 173.99 113.03 0)
 			(effects
 				(font
@@ -2740,7 +2740,7 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b91b158d-0995-46c2-acca-efa58b88f071"
-					(reference "#PWR0204")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -2762,7 +2762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61eb768a-2bdb-4bcc-81d0-7e4061d7b0c7")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0202"
 			(at 161.29 63.5 0)
 			(effects
 				(font
@@ -2812,7 +2812,7 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b91b158d-0995-46c2-acca-efa58b88f071"
-					(reference "#PWR0203")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -2916,7 +2916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86bb7a24-2e6f-41d3-a66e-f89805755036")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0201"
 			(at 184.15 57.15 0)
 			(effects
 				(font
@@ -2966,7 +2966,7 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b91b158d-0995-46c2-acca-efa58b88f071"
-					(reference "#PWR0205")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -3079,7 +3079,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bdfb24f0-5d03-498b-97c0-694535952f84")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0205"
 			(at 184.15 92.71 0)
 			(effects
 				(font
@@ -3129,7 +3129,7 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b91b158d-0995-46c2-acca-efa58b88f071"
-					(reference "#PWR0206")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -3151,7 +3151,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c664639f-2b51-49fe-923d-89d4841d634b")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR0206"
 			(at 110.49 93.98 0)
 			(effects
 				(font
@@ -3201,7 +3201,7 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b91b158d-0995-46c2-acca-efa58b88f071"
-					(reference "#PWR0201")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -3381,7 +3381,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "efdd9bcf-96da-4051-86b1-0cd8a3113a7b")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR0203"
 			(at 207.01 69.85 0)
 			(effects
 				(font
@@ -3431,7 +3431,7 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b91b158d-0995-46c2-acca-efa58b88f071"
-					(reference "#PWR0207")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)

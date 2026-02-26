@@ -1653,7 +1653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "013df395-c46b-473b-af83-2b6df3fbac0e")
-		(property "Reference" "#PWR0503"
+		(property "Reference" "#PWR0506"
 			(at 106.68 121.92 0)
 			(effects
 				(font
@@ -1703,15 +1703,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "#PWR0503")
+					(reference "#PWR0506")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "#PWR0703")
+					(reference "#PWR0706")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "#PWR0603")
+					(reference "#PWR0606")
 					(unit 1)
 				)
 			)
@@ -1727,7 +1727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37527475-955d-4bab-96ce-2502ce756b4a")
-		(property "Reference" "#PWR0501"
+		(property "Reference" "#PWR0504"
 			(at 66.04 121.92 0)
 			(effects
 				(font
@@ -1777,15 +1777,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "#PWR0501")
+					(reference "#PWR0504")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "#PWR0701")
+					(reference "#PWR0704")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "#PWR0601")
+					(reference "#PWR0604")
 					(unit 1)
 				)
 			)
@@ -1879,7 +1879,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51eb74e9-2062-4574-8713-d01ce4a1a541")
-		(property "Reference" "R502"
+		(property "Reference" "R507"
 			(at 68.58 109.2199 0)
 			(effects
 				(font
@@ -1933,15 +1933,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "R502")
+					(reference "R507")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "R702")
+					(reference "R707")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "R602")
+					(reference "R607")
 					(unit 1)
 				)
 			)
@@ -1957,7 +1957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55b91464-0854-49f1-9e4c-534a57e03a74")
-		(property "Reference" "Q502"
+		(property "Reference" "Q501"
 			(at 110.49 91.4399 0)
 			(effects
 				(font
@@ -2030,15 +2030,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "Q502")
+					(reference "Q501")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "Q702")
+					(reference "Q701")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "Q602")
+					(reference "Q601")
 					(unit 1)
 				)
 			)
@@ -2054,7 +2054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e55ee5e-d51a-4a69-b1f3-4eaf4ee82969")
-		(property "Reference" "#PWR0502"
+		(property "Reference" "#PWR0505"
 			(at 77.47 121.92 0)
 			(effects
 				(font
@@ -2104,15 +2104,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "#PWR0502")
+					(reference "#PWR0505")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "#PWR0702")
+					(reference "#PWR0705")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "#PWR0602")
+					(reference "#PWR0605")
 					(unit 1)
 				)
 			)
@@ -2128,7 +2128,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ab06f0e-8167-4d3a-ad4f-8d79211fe602")
-		(property "Reference" "R501"
+		(property "Reference" "R505"
 			(at 59.69 97.79 90)
 			(effects
 				(font
@@ -2180,15 +2180,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "R501")
+					(reference "R505")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "R701")
+					(reference "R705")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "R601")
+					(reference "R605")
 					(unit 1)
 				)
 			)
@@ -2203,7 +2203,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a99340c7-1319-4ee1-bae5-5761abd46d76")
-		(property "Reference" "R503"
+		(property "Reference" "R501"
 			(at 69.342 81.28 0)
 			(effects
 				(font
@@ -2257,15 +2257,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "R503")
+					(reference "R501")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "R703")
+					(reference "R701")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "R603")
+					(reference "R601")
 					(unit 1)
 				)
 			)
@@ -2280,7 +2280,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a9b20316-c598-485c-b6a2-bf576fa0a862")
-		(property "Reference" "R505"
+		(property "Reference" "R502"
 			(at 86.36 92.964 90)
 			(effects
 				(font
@@ -2332,15 +2332,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "R505")
+					(reference "R502")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "R705")
+					(reference "R702")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "R605")
+					(reference "R602")
 					(unit 1)
 				)
 			)
@@ -2356,7 +2356,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5ef124d-c08e-48d9-b281-8e7f573ff532")
-		(property "Reference" "C503"
+		(property "Reference" "C504"
 			(at 123.19 106.6799 0)
 			(effects
 				(font
@@ -2410,15 +2410,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "C503")
+					(reference "C504")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "C703")
+					(reference "C704")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "C603")
+					(reference "C604")
 					(unit 1)
 				)
 			)
@@ -2434,7 +2434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b80088db-2e65-4d06-a2bc-19aa9aa7b54c")
-		(property "Reference" "#PWR0504"
+		(property "Reference" "#PWR0507"
 			(at 119.38 121.92 0)
 			(effects
 				(font
@@ -2484,15 +2484,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "#PWR0504")
+					(reference "#PWR0507")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "#PWR0704")
+					(reference "#PWR0707")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "#PWR0604")
+					(reference "#PWR0607")
 					(unit 1)
 				)
 			)
@@ -2508,7 +2508,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd92b41b-4d1d-4093-98d9-b167b0e4686d")
-		(property "Reference" "Q501"
+		(property "Reference" "Q502"
 			(at 81.28 102.8699 0)
 			(effects
 				(font
@@ -2568,15 +2568,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "Q501")
+					(reference "Q502")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "Q701")
+					(reference "Q702")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "Q601")
+					(reference "Q602")
 					(unit 1)
 				)
 			)
@@ -2591,7 +2591,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d9c166f6-e723-4a56-a385-5fa3d34be3a5")
-		(property "Reference" "C501"
+		(property "Reference" "C503"
 			(at 97.79 106.68 0)
 			(effects
 				(font
@@ -2645,15 +2645,15 @@
 		(instances
 			(project "NosVolt"
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/56c5dda2-1e55-4d6c-a70d-c1acd647cefd"
-					(reference "C501")
+					(reference "C503")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/865d6fe0-7870-4134-be7f-c35221518457"
-					(reference "C701")
+					(reference "C703")
 					(unit 1)
 				)
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/b3941ffe-e8e1-48f3-a016-360d76a87258"
-					(reference "C601")
+					(reference "C603")
 					(unit 1)
 				)
 			)
