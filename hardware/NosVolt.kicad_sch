@@ -6761,6 +6761,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 137.16 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "4d09eb94-2fb3-4176-886e-a52bd8caaf68")
 		)
@@ -6816,7 +6825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 34.798 90)
 			(effects
 				(font
@@ -6836,6 +6845,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 129.54 33.02 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6905,6 +6923,15 @@
 		)
 		(property "Description" "test point"
 			(at 262.89 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 262.89 27.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7037,6 +7064,15 @@
 			)
 		)
 		(property "Description" "2.4 GHz WiFi (802.11 b/g/n) and Bluetooth ® 5 (LE) module Built around ESP32S3 series of SoCs, Xtensa ® dualcore 32bit LX7 microprocessor Flash up to 16 MB, PSRAM up to 8 MB 36 GPIOs, rich set of peripherals Onboard PCB antenna"
+			(at 217.17 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 217.17 60.96 0)
 			(effects
 				(font
@@ -7271,7 +7307,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 103.8352 44.45 0)
 			(effects
 				(font
@@ -7290,6 +7326,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 102.87 40.64 0)
 			(effects
 				(font
@@ -7365,6 +7410,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 143.51 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "4b7674c5-f577-4e3d-a806-d4e3cb420f3c")
 		)
@@ -7420,7 +7474,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 58.1152 46.99 0)
 			(effects
 				(font
@@ -7439,6 +7493,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 57.15 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 57.15 43.18 0)
 			(effects
 				(font
@@ -7618,7 +7681,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 100.33 67.818 90)
 			(effects
 				(font
@@ -7638,6 +7701,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 100.33 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 100.33 66.04 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7708,6 +7780,15 @@
 			)
 		)
 		(property "Description" "Switch Slide SP Side Slide 0.3A 5VDC 10000Cycles Gull Wing SMD T/R"
+			(at 96.52 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 96.52 87.63 0)
 			(effects
 				(font
@@ -7867,6 +7948,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 170.18 43.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "0b128349-4ab1-4970-9442-343901601ac6")
 		)
@@ -7993,6 +8083,15 @@
 		)
 		(property "Description" "test point"
 			(at 95.25 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 95.25 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8131,6 +8230,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 71.12 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "188a4d91-cd30-4d60-96b0-f22b974e4cd6")
 		)
@@ -8190,6 +8298,15 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
+			(at 265.43 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 265.43 156.21 0)
 			(effects
 				(font
@@ -8303,7 +8420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 32.258 90)
 			(effects
 				(font
@@ -8323,6 +8440,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 129.54 30.48 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8399,6 +8525,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 71.12 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ab4d71a3-2f0d-4baa-a7e2-86e32564fb03")
 		)
@@ -8458,6 +8593,15 @@
 		)
 		(property "Description" "test point"
 			(at 110.49 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 110.49 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8569,7 +8713,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 91.44 66.04 0)
 			(effects
 				(font
@@ -8597,6 +8741,15 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 91.44 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 91.44 66.04 0)
 			(effects
 				(font
@@ -8740,6 +8893,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 170.18 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8894833a-4d9c-4601-a5c8-2439d8426e94")
 		)
@@ -8777,7 +8939,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 185.42 155.448 90)
 			(effects
 				(font
@@ -8797,6 +8959,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 185.42 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 185.42 153.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8844,7 +9015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 199.39 152.7048 0)
 			(effects
 				(font
@@ -8864,6 +9035,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 195.58 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 195.58 153.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8931,6 +9111,15 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 173.99 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 173.99 143.51 0)
 			(effects
 				(font
@@ -9209,6 +9398,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 25.4 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "1b31ec69-1ac0-426f-945e-b43d9e9b30d2")
 		)
@@ -9290,6 +9488,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 38.1 29.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ac7454c5-62bd-4e0e-a7f8-76e180263e77")
 		)
@@ -9349,6 +9556,15 @@
 		)
 		(property "Description" "test point"
 			(at 93.98 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 93.98 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9656,7 +9872,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 46.99 25.908 90)
 			(effects
 				(font
@@ -9676,6 +9892,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 46.99 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 46.99 24.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9810,6 +10035,15 @@
 		)
 		(property "Description" "test point"
 			(at 130.81 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 130.81 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10083,6 +10317,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 38.1 46.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fa28b3f1-a1cc-4e91-badf-7b14b6abe4c2")
 		)
@@ -10215,6 +10458,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 35.56 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "35a6a6ca-a2ce-4b82-bf61-9463b45374de")
 		)
@@ -10274,6 +10526,15 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
+			(at 265.43 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 265.43 133.35 0)
 			(effects
 				(font
@@ -10415,6 +10676,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 57.15 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1050b383-45e4-464f-9de1-a584e0e2cb04")
 		)
@@ -10548,6 +10818,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 130.81 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2308ee0d-0dfe-4538-965a-94d968d5caf6")
 		)
@@ -10607,6 +10886,15 @@
 		)
 		(property "Description" "test point"
 			(at 62.23 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 62.23 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10748,6 +11036,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 265.43 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "98cfebbc-09b4-4aaa-a6cf-78ed4973dd5b")
 		)
@@ -10788,7 +11085,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 55.372 34.29 90)
 			(effects
 				(font
@@ -10807,6 +11104,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 57.15 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 57.15 34.29 0)
 			(effects
 				(font
@@ -10884,6 +11190,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 262.89 25.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "be24597c-d95c-4b3f-96fd-5f9d72a56e34")
 		)
@@ -10942,6 +11257,15 @@
 			)
 		)
 		(property "Description" "Programmable Resolution 1-Wire Digital Thermometer SOIC-8"
+			(at 186.69 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 186.69 128.27 0)
 			(effects
 				(font
@@ -11299,6 +11623,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 62.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a3f68a9a-fa81-4bae-b436-84fbbc87b957")
 		)
@@ -11435,6 +11768,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 265.43 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f064f3e0-23a4-4d8e-a977-7c6fea74ed75")
 		)
@@ -11494,6 +11836,15 @@
 		)
 		(property "Description" "test point"
 			(at 170.18 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 170.18 40.64 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11567,6 +11918,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 200.66 134.62 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "5566483c-b5de-49af-ab05-23c241ce3864")
 		)
@@ -11633,6 +11993,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 170.18 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2dcdff63-fe8f-4c01-aebf-6722cf3d77bb")
 		)
@@ -11673,7 +12042,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 88.5952 44.45 0)
 			(effects
 				(font
@@ -11692,6 +12061,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 87.63 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 87.63 40.64 0)
 			(effects
 				(font

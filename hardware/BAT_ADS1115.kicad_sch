@@ -2469,6 +2469,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 135.89 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "8"
 			(uuid "119cdc57-0fad-4914-8e65-b344b50d2a44")
 		)
@@ -2627,6 +2636,15 @@
 			)
 		)
 		(property "Description" "Ultra-Small, Low-Power, I2C-Compatible, 860-SPS, 16-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator, VSSOP-10"
+			(at 184.15 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 184.15 74.93 0)
 			(effects
 				(font
@@ -2873,6 +2891,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 148.59 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "6a5b2cb5-9456-4d21-a653-1e562197d5b5")
 		)
@@ -3024,6 +3051,15 @@
 		)
 		(property "Description" "4 resistor network, parallel topology"
 			(at 165.1 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 165.1 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3241,7 +3277,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 207.9752 64.77 0)
 			(effects
 				(font
@@ -3260,6 +3296,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 207.01 60.96 0)
 			(effects
 				(font
@@ -3334,6 +3379,15 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 110.49 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 110.49 77.47 0)
 			(effects
 				(font

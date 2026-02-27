@@ -1538,7 +1538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 139.3952 100.33 0)
 			(effects
 				(font
@@ -1557,6 +1557,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 138.43 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 138.43 96.52 0)
 			(effects
 				(font
@@ -1671,7 +1680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 114.3 77.978 90)
 			(effects
 				(font
@@ -1691,6 +1700,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 114.3 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 114.3 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1937,7 +1955,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 158.75 75.2348 0)
 			(effects
 				(font
@@ -1957,6 +1975,15 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 154.94 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 154.94 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2033,6 +2060,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 171.45 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4aef147d-4246-4293-be57-6c709b2e42a4")
 		)
@@ -2076,7 +2112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 79.7052 91.44 0)
 			(effects
 				(font
@@ -2095,6 +2131,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 78.74 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 78.74 87.63 0)
 			(effects
 				(font
@@ -2171,6 +2216,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 177.8 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "53c21144-791b-4c7b-9603-8a3fd3c73e68")
 		)
@@ -2240,6 +2294,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 107.95 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "7c77116f-66e2-4b59-b41d-b2adba5ab3e0")
 		)
@@ -2280,7 +2343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 140.208 104.14 90)
 			(effects
 				(font
@@ -2299,6 +2362,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 138.43 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 138.43 104.14 0)
 			(effects
 				(font
@@ -2347,7 +2419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 154.178 92.71 90)
 			(effects
 				(font
@@ -2366,6 +2438,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 152.4 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 152.4 92.71 0)
 			(effects
 				(font
@@ -2509,6 +2590,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 133.35 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d91911d9-6ffe-4b06-a8a2-3c8f672b1daa")
 		)
@@ -2552,7 +2642,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 91.1352 91.44 0)
 			(effects
 				(font
@@ -2571,6 +2661,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 90.17 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 90.17 87.63 0)
 			(effects
 				(font
@@ -2688,7 +2787,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 207.9752 96.52 0)
 			(effects
 				(font
@@ -2707,6 +2806,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 207.01 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 207.01 92.71 0)
 			(effects
 				(font
@@ -2758,7 +2866,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 108.9152 100.33 0)
 			(effects
 				(font
@@ -2777,6 +2885,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 107.95 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 107.95 96.52 0)
 			(effects
 				(font
@@ -2827,7 +2944,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 188.9252 96.52 0)
 			(effects
 				(font
@@ -2846,6 +2963,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 187.96 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
 			(at 187.96 92.71 0)
 			(effects
 				(font
@@ -2922,6 +3048,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" ""
+			(at 133.35 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "29dae5f8-53cb-4565-97b9-cf2639a15f02")
 		)
@@ -2983,7 +3118,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.02 85.598 90)
 			(effects
 				(font
@@ -3003,6 +3138,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 160.02 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 160.02 83.82 90)
 			(effects
 				(font
 					(size 1.27 1.27)
