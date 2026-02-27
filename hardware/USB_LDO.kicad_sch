@@ -1001,23 +1001,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "F"
-				(at -2.54 0 90)
+			(property "Reference" "F801"
+				(at 6.35 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "Polyfuse"
-				(at 2.54 0 90)
+			(property "Value" "Polyfuse 0.75A"
+				(at 3.81 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Fuse:Fuse_0805_2012Metric"
 				(at 1.27 -5.08 0)
 				(effects
 					(font
@@ -1054,7 +1054,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "*polyfuse* *PTC*"
+			(property "ki_fp_filters" "*polyfuse* *PTC* *fuse*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3695,9 +3695,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9e04a895-1a79-415a-ba7f-f27c40822af4")
+		(fields_autoplaced yes)
+		(uuid "ad620225-eab1-487a-a022-2d25c228d07d")
 		(property "Reference" "F801"
-			(at 119.634 72.136 90)
+			(at 119.38 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3740,14 +3741,14 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "2c4e2ce0-fdbd-462b-ac02-e2bfba123c6e")
-		)
 		(pin "2"
-			(uuid "e16a0e6d-591a-497f-8d95-23a8ba90b2be")
+			(uuid "6b07a47f-2f8d-47b0-9c94-17111bedbcb3")
+		)
+		(pin "1"
+			(uuid "61bc0559-bc06-46bf-9d6e-4212fab41532")
 		)
 		(instances
-			(project "NosVolt"
+			(project ""
 				(path "/2a3ef4c2-927a-45cd-a4f2-5ee83a7e9444/e82b3fa3-70c5-4043-a1cf-3e899c33675e"
 					(reference "F801")
 					(unit 1)
