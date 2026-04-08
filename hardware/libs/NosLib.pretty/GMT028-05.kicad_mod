@@ -94,8 +94,19 @@
 		(layer "F.SilkS")
 		(uuid "e1fcf798-8952-49ad-a098-0deb69116989")
 	)
+	(fp_rect
+		(start -35.8 -21.9)
+		(end 21.6 21.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d68af47e-a847-486a-a9a0-f06350042cb2")
+	)
 	(fp_text user "RST"
-		(at -36.5 -2.0005 0)
+		(at -43.666667 -2.0005 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "1b93e917-77ca-48a5-9675-eb7b8d8a6c79")
@@ -108,7 +119,7 @@
 		)
 	)
 	(fp_text user "SCK"
-		(at -36.5 3.0795 0)
+		(at -43.904762 3.0795 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "2a5aad98-7d29-4421-804e-9d50eee335f0")
@@ -121,7 +132,7 @@
 		)
 	)
 	(fp_text user "SDA"
-		(at -36.5 0.5395 0)
+		(at -43.761905 0.5395 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "435d9bc5-2f2b-4224-9c6f-b3215dcce754")
@@ -134,7 +145,7 @@
 		)
 	)
 	(fp_text user "VCC"
-		(at -36.5 5.6195 0)
+		(at -43.809524 5.6195 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "5b10b8bc-8919-40e0-8f5a-2626d8c0f52e")
@@ -147,7 +158,7 @@
 		)
 	)
 	(fp_text user "GND"
-		(at -36.5 8.1595 0)
+		(at -44 8.1595 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "93f0fc9d-b7fb-496d-b28a-7d4af0e817dd")
@@ -160,7 +171,7 @@
 		)
 	)
 	(fp_text user "DC"
-		(at -36.5 -4.5405 0)
+		(at -42.952381 -4.5405 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "ab65d3b0-62a9-4fe9-9514-459330d3d1c0")
@@ -173,7 +184,7 @@
 		)
 	)
 	(fp_text user "CS"
-		(at -36.5 -7.0805 0)
+		(at -42.904762 -7.0805 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "e66d4762-fc5c-466b-9c1d-655b218adb94")
@@ -194,6 +205,158 @@
 			(font
 				(size 1 1)
 				(thickness 0.15)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.SilkS")
+		(uuid "1518b97b-ac64-478e-abb7-fe327bbff150")
+		(pts
+			(xy 21.6 -25) (xy 21.6 -21.9)
+		)
+		(height 11.8)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "3.1"
+			(at 32.3 -23.45 90)
+			(layer "F.SilkS")
+			(uuid "1518b97b-ac64-478e-abb7-fe327bbff150")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.SilkS")
+		(uuid "4e1d9697-615a-41de-9389-6bbe1911285a")
+		(pts
+			(xy -35.8 -21.9) (xy 21.6 -21.9)
+		)
+		(height -8.1)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "57.4"
+			(at -7.1 -31.1 0)
+			(layer "F.SilkS")
+			(uuid "4e1d9697-615a-41de-9389-6bbe1911285a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.SilkS")
+		(uuid "a6d0ff33-2a2f-40c7-80db-102590c25abb")
+		(pts
+			(xy 21.6 -21.9) (xy 21.6 21.5)
+		)
+		(height 4.2)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "43.4"
+			(at 24.7 -0.2 90)
+			(layer "F.SilkS")
+			(uuid "a6d0ff33-2a2f-40c7-80db-102590c25abb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "F.SilkS")
+		(uuid "bc56a598-89f0-4cb6-92d9-52321f32182b")
+		(pts
+			(xy 40 21.5) (xy 21.6 21.5)
+		)
+		(height 6.8)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "18.4"
+			(at 30.8 27.2 0)
+			(layer "F.SilkS")
+			(uuid "bc56a598-89f0-4cb6-92d9-52321f32182b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
 			)
 		)
 	)
