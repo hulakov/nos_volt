@@ -30108,7 +30108,7 @@
 			)
 		)
 	)
-	(footprint "SSSS811101:SW_SSSS811101"
+	(footprint "NosInputOutput:SW_SSSS811101"
 		(layer "F.Cu")
 		(uuid "ecbf417d-b6ea-46c5-828c-b8af1e288fe7")
 		(at 171.749436 95.3)

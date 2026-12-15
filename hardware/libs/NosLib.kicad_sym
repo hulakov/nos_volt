@@ -1405,7 +1405,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "SSSS811101:SW_SSSS811101"
+		(property "Footprint" "NosInputOutput:SW_SSSS811101"
 			(at 0 0 0)
 			(effects
 				(font
