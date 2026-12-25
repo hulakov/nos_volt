@@ -1,5 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "NosLib")(type "KiCad")(uri "${KIPRJMOD}/libs/NosLib.kicad_sym")(options "")(descr ""))
-)
- 
